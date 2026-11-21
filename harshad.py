@@ -50,7 +50,7 @@ def main():
 def get_digits_in_base_10(n):
 	digits = list(str(n))
 	# digits[::-1] <- this reverses the items in the list, but why?
-	return digitis if digits else [0]
+	return digits if digits else [0]
 
 def digits_sum_in_base_10(n):
 	# get list of characters in the number

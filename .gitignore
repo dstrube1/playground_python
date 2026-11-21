@@ -1,4 +1,2 @@
-
-.DS_Store
-othersStuff/.DS_Store
-othersStuff/.DS_Store
+*.DS_Store
+*/__pycache__/*
