@@ -119,7 +119,7 @@ print("Start: ", list1)
 bubbleSort(list1)
 print("Result: ", list1)
 
-# TODO: in order to make sure that there is no function cross contamination 
+# In order to make sure that there is no function cross contamination 
 # (ie, reusing variable name dataset), use new list for each example
 print("mergeSort: ")
 list2 = list0.copy()

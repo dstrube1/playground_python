@@ -5,24 +5,15 @@ Given a list of intervals where each interval is represented as a pair [start, e
 (with start <= end), return a new list of non-overlapping intervals that cover all 
 the intervals in the input.
 
-Example 1
-Input: [[1, 3], [2, 6], [8, 10], [15, 18]]
-
-Output: [[1, 6], [8, 10], [15, 18]]
-
-Why: [1, 3] and [2, 6] overlap at 2..3, so they merge into [1, 6].
-
-Example 2
-Input: [[1, 4], [4, 5]]
-
-Output: [[1, 5]]
-
-Why: 
 """
 
 def merge(data: list[list[int]] | None) -> : list[list[int]]:
-	if data is None or len(data) == 0 or len(data) == 1:
+	if data is None or len(data) == 0: 
+		return []
+	
+	if len(data) == 1:
 		return data
+	
 	sorted_data = sorted(data, key=lambda pair: pair[0])
 
 	# a new merged result list, starting with the first element in data
